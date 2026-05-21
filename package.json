@@ -1,0 +1,25 @@
+{
+	"devDependencies": {
+		"@prisma/adapter-better-sqlite3": "^7.8.0",
+		"@types/better-sqlite3": "^7.6.13",
+		"@types/express": "^5.0.6",
+		"@types/jest": "^30.0.0",
+		"@types/node": "^25.9.1",
+		"@types/supertest": "^7.2.0",
+		"dotenv": "^17.4.2",
+		"jest": "^30.4.2",
+		"nodemon": "^3.1.14",
+		"prisma": "^7.8.0",
+		"supertest": "^7.2.2",
+		"ts-node": "^10.9.2",
+		"tsx": "^4.22.3",
+		"typescript": "^6.0.3"
+	},
+	"type": "module",
+	"dependencies": {
+		"@prisma/client": "^7.8.0",
+		"express": "^5.2.1",
+		"prettier": "^3.8.3",
+		"zod": "^4.4.3"
+	}
+}
