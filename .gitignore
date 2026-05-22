@@ -4,4 +4,4 @@ node_modules
 
 *.db
 
-/generated/prisma
+/backend/generated/prisma
